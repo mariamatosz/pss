@@ -145,7 +145,7 @@ window.DADOS = {
       "resumo": "Fiocruz · Nascer no Brasil II: Brasil, resultados estaduais devem ser identificados. Dados: Coleta nacional: outubro de 2021 a março de 2025."
     },
     "revisao2024": {
-      "curta": "Leite e colaboradores",
+      "curta": "Leite et al. (2024)",
       "completa": "LEITE, Tatiana Henriques et al. Epidemiologia da violência obstétrica: uma revisão narrativa do contexto brasileiro. Ciência & Saúde Coletiva, 29(9), 2024. DOI: 10.1590/1413-81232024299.12222023.",
       "url": "https://www.scielo.br/j/csc/a/LbMdhqnGHfRRhNfJWJgpPjd/?lang=pt",
       "tipo": "Revisão científica",
@@ -158,7 +158,7 @@ window.DADOS = {
       "resumo": "Leite et al. (2024): Contexto brasileiro. Dados: Estudos de períodos e métodos diversos."
     },
     "notificacao2025": {
-      "curta": "Ildefonso e colaboradores",
+      "curta": "Ildefonso et al. (2025)",
       "completa": "ILDEFONSO, Emmanuele Mainart et al. Violência obstétrica: reflexão sobre a notificação para alcance dos objetivos de desenvolvimento sustentável. Revista Brasileira de Enfermagem, 78(3), 2025. DOI: 10.1590/0034-7167-2024-0523pt.",
       "url": "https://www.scielo.br/j/reben/a/PVXRDfVVkByN6RK7885zZpC/?lang=pt",
       "tipo": "Artigo de reflexão, não estima prevalência",
@@ -171,7 +171,7 @@ window.DADOS = {
       "resumo": "Ildefonso et al. (2025): Brasil. Dados: Não se aplica."
     },
     "zanardo2017": {
-      "curta": "Zanardo e colaboradores",
+      "curta": "Zanardo et al. (2017)",
       "completa": "ZANARDO, Gabriela Lemos de Pinho et al. Violência obstétrica no Brasil: uma revisão narrativa. Psicologia & Sociedade, 29, 2017. DOI: 10.1590/1807-0310/2017v29155043.",
       "url": "https://www.scielo.br/j/psoc/a/J7CMV7LK79LJTnX9gFyWHNN/?lang=pt",
       "tipo": "Revisão narrativa / histórica",
@@ -223,7 +223,7 @@ window.DADOS = {
       "resumo": "Ministério Público · Como denunciar: Brasil, portal do MPAC. Dados: Não se aplica."
     },
     "ouvidorsus2026": {
-      "curta": "OuvidorSUS · levantamento da autora",
+      "curta": "OuvidorSUS, dados organizados pela autora",
       "completa": "Ministério da Saúde. OuvidorSUS. Manifestações sobre violência obstétrica, 2016 a 2025. Levantamento solicitado por Maria Fernanda Souza Matos.",
       "url": "https://falabr.cgu.gov.br/",
       "tipo": "Dados documentais da autora",
@@ -249,7 +249,7 @@ window.DADOS = {
       "resumo": "OMS e parceiros (2025): Internacional. Dados: Síntese de evidências e ferramentas, não é pesquisa de prevalência."
     },
     "defensorias2026": {
-      "curta": "Fondello e colaboradores",
+      "curta": "Fondello et al. (2026)",
       "completa": "FONDELLO, Milena de Almeida Bittencourt et al. Entre cartilhas e canais de denúncia: a atuação das Defensorias Públicas Estaduais brasileiras frente à violência obstétrica. Cadernos Ibero-Americanos de Direito Sanitário, v. 15, 2026.",
       "url": "https://www.cadernos.prodisa.fiocruz.br/index.php/cadernos/article/view/1388",
       "tipo": "Pesquisa documental",

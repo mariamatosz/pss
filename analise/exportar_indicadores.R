@@ -2,7 +2,8 @@
 # Transcrições verificadas -> validação -> JSON público, sem estimar valores ausentes.
 if (!requireNamespace('jsonlite', quietly=TRUE)) stop('Instale jsonlite: install.packages("jsonlite")')
 args <- commandArgs(trailingOnly=TRUE)
-csv <- if (length(args)>=1) args[1] else 'analise/indicadores-publicos.csv'
+if (!length(args) || length(args)>3) stop('Uso: Rscript analise/exportar_indicadores.R \"C:/Pesquisa/indicadores-publicos.csv\" [metadados.json] [saida.json]')
+csv <- args[1]
 metadata <- if (length(args)>=2) args[2] else 'analise/fontes-indicadores.json'
 output <- if (length(args)>=3) args[3] else 'dados/indicadores-publicos.json'
 d <- read.csv(csv, colClasses='character', check.names=FALSE, fileEncoding='UTF-8-BOM', na.strings='')

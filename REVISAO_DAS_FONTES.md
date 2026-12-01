@@ -8,4 +8,4 @@ A pesquisa FPA/Sesc usa campo de 2023. O perfil por raça/cor usa A cor da dor, 
 
 Os valores do OuvidorSUS foram transcritos do material acadêmico fornecido pela autora. Essa é a proveniência interna da transcrição, não a fonte institucional exibida no site. O documento original da resposta administrativa ainda deve ser anexado e conferido. Não atribuir a ele autenticação já realizada.
 
-Não há resultados reais de formulários. Os exemplos ficam separados em resultados.js e identificados como fictícios. As referências e leis não são atualizadas automaticamente.
+Os resultados agregados do formulário de experiências de parto ficam em `dados/resultados-pesquisa.json`. As respostas individuais e os relatos abertos não são publicados. As referências e leis não são atualizadas automaticamente.

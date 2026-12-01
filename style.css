@@ -221,6 +221,7 @@ footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 @media(max-width:900px){.nav .links a{font-size:.8125rem;padding-inline:8px}}
 @media(max-width:760px){.pesquisa-pendente{padding:20px}.pesquisa-tabela th:first-child{width:50%}.nav .links a{font-size:.9375rem}}
 .pesquisa-legenda{padding-left:24px;display:grid;gap:6px;font-size:.875rem;color:var(--ink-2)}
+.opcoes-agrupadas{display:block;margin:.2rem 0;font-size:.875rem;font-weight:400;line-height:1.45;color:var(--ink-2)}
 
 /* Proveniência dos conteúdos e período dos indicadores. */
 .cmeta{font-size:.8125rem;color:var(--ink-3);margin:0 0 18px}
@@ -290,3 +291,8 @@ strong,b,.stat-label{font-weight:700;font-style:normal}
 .painel>.ptitle{max-width:32ch}.painel .aviso{margin-block:20px}.painel .aviso summary{font-weight:700}
 #entenda .painel{margin-top:30px}.lista li{gap:20px}.lista .lano{overflow-wrap:anywhere}
 @media(max-width:600px){.percurso a{padding:7px 12px}.hero .hstat{padding:22px}.passagem{padding:14px}}
+
+.pergunta-grafico{margin:0 0 12px;padding:10px 12px;border-left:3px solid var(--brand);background:var(--surface-2);color:var(--ink-2);font-size:.9375rem}.pergunta-grafico strong{color:var(--ink)}
+.resumo-respostas{margin:12px 0;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:6px;color:var(--ink);line-height:1.55}.resumo-respostas strong{color:var(--brand-dark)}
+
+.grupo-subtitulo{margin:-2px 0 18px;color:var(--ink-2);font-size:.9375rem}.filtro-pergunta{display:grid;gap:6px;max-width:520px;margin:0 0 18px;color:var(--ink);font-weight:700}.filtro-pergunta-controle{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit;font-weight:400}.pesquisa-contexto{margin-top:16px}

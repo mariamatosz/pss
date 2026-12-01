@@ -27,17 +27,6 @@
       });
     });
   }
-  function download(filename, text, type) {
-    const url = URL.createObjectURL(new Blob([text], {type}));
-    const a = node('a'); a.href = url; a.download = filename;
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
-  function csvCell(s) {
-    let t = String(s);
-    if (/^[=+@\-\t\r]/.test(t)) t = "'" + t;
-    return '"' + t.replace(/"/g, '""') + '"';
-  }
   async function show(s, revision) {
     const current = ++generation;
     const percent = s.unidade === '%';
@@ -70,19 +59,7 @@
     const a = node('a',window.DADOS.fontes[s.fonte].curta,'src');a.href='#fonte-'+s.fonte;
     source.append('Fonte: ',a);
     card.appendChild(source);
-    const buttons = node('div',null,'btns');
-    ['CSV','JSON'].forEach(type => {
-      const b=node('button','Baixar este conjunto ('+type+')','btn ghost');b.type='button';
-      b.addEventListener('click',() => {
-        if(type==='JSON') download(s.id+'.json',JSON.stringify({schema_version:1,revisado_em:revision,conjuntos:[s]},null,2),'application/json;charset=utf-8');
-        else {
-          const rows=[['conjunto','rotulo','valor','unidade','periodo','abrangencia','populacao','publicacao','fonte_url','localizador','nota','revisado_em'],
-            ...s.itens.map(i=>[s.id,i.rotulo,String(i.valor).replace('.',','),s.unidade,s.periodo,s.abrangencia,s.populacao,s.publicacao,s.url,s.localizador,s.nota,revision])];
-          download(s.id+'.csv','\uFEFF'+rows.map(r=>r.map(csvCell).join(';')).join('\r\n'),'text/csv;charset=utf-8');
-        }
-      });buttons.appendChild(b);
-    });
-    card.appendChild(buttons);content.appendChild(card);
+    content.appendChild(card);
     try {
       await window.carregarApexCharts();
       if(current!==generation) return;
@@ -103,7 +80,7 @@
         const legend=node('ol',null,'pesquisa-legenda');s.itens.forEach(i=>legend.appendChild(node('li',i.rotulo)));plot.after(legend);
       }
     } catch (_) {
-      if(current===generation){plot.hidden=true;status.textContent='O gráfico não pôde ser exibido. A tabela e os downloads continuam disponíveis.';}
+      if(current===generation){plot.hidden=true;status.textContent='O gráfico não pôde ser exibido. A tabela continua disponível.';}
     }
   }
   async function init() {

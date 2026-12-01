@@ -1,12 +1,12 @@
 #!/usr/bin/env Rscript
-# Parto sem silêncio: CSV revisado -> estatísticas agregadas -> JSON público.
-# Execute na raiz do projeto; veja ATUALIZAR_RESULTADOS.md.
+# Processador de uma configuração anterior do Parto Sem Silêncio.
+# Para os dois formulários da pesquisa, use gerar_resultados.R.
 if (!requireNamespace("jsonlite", quietly = TRUE)) {
   stop('Instale a dependência: install.packages("jsonlite")', call. = FALSE)
 }
 args <- commandArgs(trailingOnly = TRUE)
 if (!length(args)) stop('Uso: Rscript analise/tratar_respostas.R respostas.csv [saida.json] [configuracao.json] [separador]\nOu: Rscript analise/tratar_respostas.R --pendente [saida.json]', call. = FALSE)
-output <- if (length(args) >= 2) args[2] else "dados/resultados-pesquisa.json"
+output <- if (length(args) >= 2) args[2] else "dados/resultados-modelo.json"
 config_path <- if (length(args) >= 3) args[3] else "analise/configuracao.json"
 sep <- if (length(args) >= 4) args[4] else ","
 if (!sep %in% c(",", ";", "\t")) stop("Separador CSV inválido.")

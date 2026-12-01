@@ -1,7 +1,1144 @@
 {
   "schema_version": 1,
-  "status": "pendente",
-  "atualizado_em": null,
-  "total_respostas": null,
-  "grupos": []
+  "status": "disponivel",
+  "atualizado_em": "2026-11-22T11:43:51Z",
+  "total_respostas": 21,
+  "sintese": "Os formulários reúnem relatos de experiências de parto e de atuação de doulas e acompanhantes.",
+  "grupos": [
+    {
+      "id": "mulheres",
+      "titulo": "Experiências de parto",
+      "descricao": "Respostas de 16 mulheres com experiência de parto.",
+      "graficos": [
+        {
+          "id": "experiencias-informacao-pre-natal",
+          "titulo": "Direitos no pré-natal",
+          "pergunta": "Durante o pré-natal, houve informação sobre direitos no parto?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Informação clara e detalhada",
+              "quantidade": 9,
+              "percentual": 56.2
+            },
+            {
+              "rotulo": "Informação superficial",
+              "quantidade": 4,
+              "percentual": 25
+            },
+            {
+              "rotulo": "Nenhuma informação sobre direitos",
+              "quantidade": 3,
+              "percentual": 18.8
+            }
+          ],
+          "resumo": "9 das 16 participantes disseram ter recebido informações claras e detalhadas. 3 disseram que não receberam informações sobre seus direitos.",
+          "categoria": "Acolhimento e direitos"
+        },
+        {
+          "id": "experiencias-tipo-parto",
+          "titulo": "Tipo de parto",
+          "pergunta": "Qual foi o tipo de parto mais recente?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Parto vaginal sem intervenções",
+              "quantidade": 6,
+              "percentual": 37.5
+            },
+            {
+              "rotulo": "Cesárea por indicação médica",
+              "quantidade": 5,
+              "percentual": 31.2
+            },
+            {
+              "rotulo": "Cesárea por decisão da participante",
+              "quantidade": 3,
+              "percentual": 18.8
+            },
+            {
+              "rotulo": "Parto vaginal com intervenções",
+              "quantidade": 2,
+              "percentual": 12.5
+            }
+          ],
+          "resumo": "O parto vaginal sem intervenções foi a resposta mais frequente, com 6 das 16 respostas. 5 participantes relataram cesárea por indicação médica ou obstétrica.",
+          "categoria": "Contexto do parto"
+        },
+        {
+          "id": "experiencias-instituicao",
+          "titulo": "Local do parto",
+          "pergunta": "Em que tipo de instituição ocorreu o parto?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Hospital ou maternidade privada/convênio",
+              "quantidade": 8,
+              "percentual": 50
+            },
+            {
+              "rotulo": "Hospital público (SUS)",
+              "quantidade": 5,
+              "percentual": 31.2
+            },
+            {
+              "rotulo": "Domicílio (parto domiciliar planejado)",
+              "quantidade": 3,
+              "percentual": 18.8
+            }
+          ],
+          "resumo": "8 das 16 participantes relataram parto em hospital ou maternidade privada, 5 no SUS e 3 em domicílio.",
+          "categoria": "Contexto do parto"
+        },
+        {
+          "id": "experiencias-acompanhante",
+          "titulo": "Acompanhamento no parto",
+          "pergunta": "Houve acompanhante durante o trabalho de parto ou parto?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Acompanhante durante todo o período",
+              "quantidade": 14,
+              "percentual": 87.5
+            },
+            {
+              "rotulo": "Presença parcial ou ausência de acompanhante",
+              "quantidade": 2,
+              "percentual": 12.5,
+              "opcoes_agrupadas": [
+                "Acompanhante em parte do tempo",
+                "Ausência de acompanhante"
+              ]
+            }
+          ],
+          "resumo": "14 das 16 participantes disseram ter tido acompanhante durante todo o período.",
+          "categoria": "Acompanhamento"
+        },
+        {
+          "id": "experiencias-doula",
+          "titulo": "Apoio de doula",
+          "pergunta": "Houve apoio de doula durante o parto?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Desconhecia o trabalho da doula na época",
+              "quantidade": 6,
+              "percentual": 37.5
+            },
+            {
+              "rotulo": "Preferiu não ter doula",
+              "quantidade": 5,
+              "percentual": 31.2
+            },
+            {
+              "rotulo": "Gostaria de ter contado com uma doula",
+              "quantidade": 3,
+              "percentual": 18.8
+            },
+            {
+              "rotulo": "Teve apoio de doula",
+              "quantidade": 2,
+              "percentual": 12.5
+            }
+          ],
+          "resumo": "6 das 16 participantes disseram que não sabiam o que era doula na época. 2 contaram com esse apoio no parto.",
+          "categoria": "Acompanhamento"
+        },
+        {
+          "id": "experiencias-episiotomia",
+          "titulo": "Episiotomia",
+          "pergunta": "Houve episiotomia e a parturiente foi informada e consentiu?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Sem episiotomia",
+              "quantidade": 13,
+              "percentual": 81.2
+            },
+            {
+              "rotulo": "Outras experiências com a episiotomia",
+              "quantidade": 3,
+              "percentual": 18.8,
+              "opcoes_agrupadas": [
+                "Episiotomia com informação e consentimento",
+                "Episiotomia sem informação ou consulta prévia",
+                "Não soube dizer ou não se lembrava"
+              ]
+            }
+          ],
+          "resumo": "13 das 16 participantes responderam que não passaram por episiotomia. 2 relataram o procedimento. 1 não soube dizer ou lembrar se houve o corte.",
+          "categoria": "Procedimentos e consentimento"
+        },
+        {
+          "id": "experiencias-consentimento",
+          "titulo": "Consentimento informado",
+          "pergunta": "Foi assinado algum documento de consentimento antes dos procedimentos?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Não se lembrava de ter assinado",
+              "quantidade": 6,
+              "percentual": 37.5
+            },
+            {
+              "rotulo": "Não assinou documento",
+              "quantidade": 4,
+              "percentual": 25
+            },
+            {
+              "rotulo": "Assinou e teve tempo para ler e entender",
+              "quantidade": 3,
+              "percentual": 18.8
+            },
+            {
+              "rotulo": "Assinou sem tempo ou condições para ler com atenção",
+              "quantidade": 3,
+              "percentual": 18.8
+            }
+          ],
+          "resumo": "6 das 16 participantes não se lembravam de assinar um documento. 4 disseram que não assinaram.",
+          "categoria": "Procedimentos e consentimento"
+        },
+        {
+          "id": "experiencias-peregrinacao",
+          "titulo": "Busca por atendimento",
+          "pergunta": "Foi necessário procurar mais de um serviço até conseguir atendimento?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Atendimento no primeiro local",
+              "quantidade": 9,
+              "percentual": 56.2
+            },
+            {
+              "rotulo": "Não se aplica",
+              "quantidade": 5,
+              "percentual": 31.2
+            },
+            {
+              "rotulo": "Busca por dois ou mais serviços",
+              "quantidade": 2,
+              "percentual": 12.5
+            }
+          ],
+          "resumo": "9 das 16 participantes disseram que foram atendidas no primeiro local. 2 relataram ter passado por dois ou mais serviços.",
+          "categoria": "Acesso ao atendimento"
+        },
+        {
+          "id": "experiencias-situacoes",
+          "titulo": "Situações vividas",
+          "pergunta": "Quais situações foram vividas durante o trabalho de parto ou parto?",
+          "tipo": "multipla",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Nenhuma das situações listadas",
+              "quantidade": 10,
+              "percentual": 62.5
+            },
+            {
+              "rotulo": "Falta de explicação sobre procedimentos",
+              "quantidade": 3,
+              "percentual": 18.8
+            },
+            {
+              "rotulo": "Comentários constrangedores ou de julgamento",
+              "quantidade": 2,
+              "percentual": 12.5
+            },
+            {
+              "rotulo": "Procedimento sem autorização",
+              "quantidade": 2,
+              "percentual": 12.5
+            },
+            {
+              "rotulo": "Recusa ou demora no atendimento",
+              "quantidade": 2,
+              "percentual": 12.5
+            },
+            {
+              "rotulo": "Outras situações durante o atendimento",
+              "quantidade": 3,
+              "percentual": 18.8,
+              "opcoes_agrupadas": [
+                "Dor ou desconforto ignorado pela equipe",
+                "Pressão sobre peso, aparência ou comportamento",
+                "Recusa de acompanhante"
+              ]
+            }
+          ],
+          "resumo": "10 das 16 participantes marcaram que não vivenciaram nenhuma situação da lista. A falta de informação clara foi assinalada por 3.",
+          "categoria": "Situações vividas"
+        },
+        {
+          "id": "experiencias-tipos-violencia",
+          "titulo": "Tipos identificados",
+          "pergunta": "Quais tipos de violência foram identificados?",
+          "tipo": "multipla",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Não relatou violência obstétrica",
+              "quantidade": 11,
+              "percentual": 68.8
+            },
+            {
+              "rotulo": "Teve dificuldade para identificar o tipo",
+              "quantidade": 2,
+              "percentual": 12.5
+            },
+            {
+              "rotulo": "Violência informacional",
+              "quantidade": 2,
+              "percentual": 12.5
+            },
+            {
+              "rotulo": "Outros tipos de violência citados",
+              "quantidade": 2,
+              "percentual": 12.5,
+              "opcoes_agrupadas": [
+                "Violência física",
+                "Violência psicológica"
+              ]
+            }
+          ],
+          "resumo": "11 das 16 participantes assinalaram que não vivenciaram violência obstétrica. Violência informacional e dificuldade de identificar o tipo apareceram em 2 respostas cada.",
+          "categoria": "Reconhecimento"
+        },
+        {
+          "id": "experiencias-tempo-reconhecimento",
+          "titulo": "Quando houve reconhecimento",
+          "pergunta": "Quando a experiência passou a ser reconhecida como violência obstétrica?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Não se aplica",
+              "quantidade": 10,
+              "percentual": 62.5
+            },
+            {
+              "rotulo": "Momento do reconhecimento ou dúvida",
+              "quantidade": 6,
+              "percentual": 37.5,
+              "opcoes_agrupadas": [
+                "Ainda havia dúvida",
+                "Anos depois",
+                "Durante o parto",
+                "Semanas ou meses depois"
+              ]
+            }
+          ],
+          "resumo": "2 participantes reconheceram a situação durante o parto e 2 ainda não tinham certeza. Para 10, a pergunta não se aplicava.",
+          "categoria": "Reconhecimento"
+        },
+        {
+          "id": "experiencias-fonte-informacao",
+          "titulo": "Primeiro contato com o tema",
+          "pergunta": "Qual foi a primeira fonte de informação sobre violência obstétrica?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Redes sociais ou influenciadores",
+              "quantidade": 5,
+              "percentual": 31.2
+            },
+            {
+              "rotulo": "Notícias ou reportagens",
+              "quantidade": 4,
+              "percentual": 25
+            },
+            {
+              "rotulo": "Outros primeiros contatos com o tema",
+              "quantidade": 7,
+              "percentual": 43.8,
+              "opcoes_agrupadas": [
+                "Amigos, familiares ou outras mães",
+                "Busca na internet",
+                "Doula ou acompanhante",
+                "Primeiro contato no questionário",
+                "Profissional de saúde"
+              ]
+            }
+          ],
+          "resumo": "Redes sociais foram a primeira fonte para 5 das 16 participantes. Notícias e reportagens foram citadas por 4.",
+          "categoria": "Reconhecimento"
+        },
+        {
+          "id": "experiencias-conversa-equipe",
+          "titulo": "Conversa com a equipe",
+          "pergunta": "Houve conversa com profissionais sobre o que aconteceu no parto?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Conversa clara e acolhedora",
+              "quantidade": 9,
+              "percentual": 56.2
+            },
+            {
+              "rotulo": "Conversa superficial",
+              "quantidade": 4,
+              "percentual": 25
+            },
+            {
+              "rotulo": "Nenhuma conversa",
+              "quantidade": 3,
+              "percentual": 18.8
+            }
+          ],
+          "resumo": "9 das 16 participantes relataram uma conversa clara e acolhedora. 4 disseram que a conversa foi superficial e 3 que não houve conversa.",
+          "categoria": "Apoio após o parto"
+        },
+        {
+          "id": "experiencias-impacto-pos-parto",
+          "titulo": "Impactos após o parto",
+          "pergunta": "A experiência afetou a saúde física ou emocional após o parto?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Não se aplica",
+              "quantidade": 7,
+              "percentual": 43.8
+            },
+            {
+              "rotulo": "Nenhum impacto percebido",
+              "quantidade": 5,
+              "percentual": 31.2
+            },
+            {
+              "rotulo": "Impacto percebido ou ainda incerto",
+              "quantidade": 4,
+              "percentual": 25,
+              "opcoes_agrupadas": [
+                "Ainda não sabia avaliar",
+                "Impacto leve",
+                "Impacto significativo"
+              ]
+            }
+          ],
+          "resumo": "5 das 16 participantes disseram não ter percebido impacto. Para 7, a pergunta não se aplicava.",
+          "categoria": "Apoio após o parto"
+        },
+        {
+          "id": "experiencias-saude-mental",
+          "titulo": "Apoio em saúde mental",
+          "pergunta": "Foi buscado ou recebido apoio de saúde mental após o parto?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Não sentiu necessidade de buscar apoio",
+              "quantidade": 8,
+              "percentual": 50
+            },
+            {
+              "rotulo": "Sentiu necessidade, mas não buscou apoio",
+              "quantidade": 6,
+              "percentual": 37.5
+            },
+            {
+              "rotulo": "Buscou apoio e não conseguiu atendimento",
+              "quantidade": 2,
+              "percentual": 12.5
+            }
+          ],
+          "resumo": "6 das 16 participantes disseram que sentiam necessidade de apoio, mas não buscaram. 2 buscaram e não conseguiram atendimento.",
+          "categoria": "Apoio após o parto"
+        },
+        {
+          "id": "experiencias-maternidade-futura",
+          "titulo": "Planos de maternidade",
+          "pergunta": "A experiência influenciou decisões futuras sobre maternidade?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Sem influência nos planos",
+              "quantidade": 10,
+              "percentual": 62.5
+            },
+            {
+              "rotulo": "Ainda não havia pensado no assunto",
+              "quantidade": 3,
+              "percentual": 18.8
+            },
+            {
+              "rotulo": "Mudanças nos planos de maternidade",
+              "quantidade": 3,
+              "percentual": 18.8,
+              "opcoes_agrupadas": [
+                "Planejava outro parto em condições diferentes",
+                "Preferia evitar nova gestação",
+                "Pretendia ter apoio especializado no próximo parto"
+              ]
+            }
+          ],
+          "resumo": "10 das 16 participantes disseram que a experiência não influenciou planos futuros. 3 ainda não tinham pensado sobre isso.",
+          "categoria": "Apoio após o parto"
+        },
+        {
+          "id": "experiencias-denuncia",
+          "titulo": "Denúncia formal",
+          "pergunta": "O ocorrido foi relatado ou denunciado formalmente?",
+          "tipo": "unica",
+          "base": 4,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 12,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Não denunciou formalmente",
+              "quantidade": 4,
+              "percentual": 100
+            }
+          ],
+          "resumo": "Das 4 participantes que responderam sobre denúncia, nenhuma relatou ter feito uma denúncia formal. 2 disseram saber onde denunciar e 2 disseram não saber.",
+          "categoria": "Denúncia e barreiras",
+          "detalhe_base": {
+            "na": 12,
+            "sem_ocorrencia": 0,
+            "livre": 0,
+            "branco": 0,
+            "demais": 0
+          }
+        },
+        {
+          "id": "experiencias-motivos-nao-denuncia",
+          "titulo": "Motivos para não denunciar",
+          "pergunta": "Quais motivos foram apontados para não realizar uma denúncia formal?",
+          "tipo": "multipla",
+          "base": 6,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 10,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Desconhecimento dos canais de denúncia",
+              "quantidade": 2,
+              "percentual": 33.3
+            },
+            {
+              "rotulo": "Falta de tempo ou energia no pós-parto",
+              "quantidade": 2,
+              "percentual": 33.3
+            },
+            {
+              "rotulo": "Medo de retaliação ou julgamento",
+              "quantidade": 2,
+              "percentual": 33.3
+            },
+            {
+              "rotulo": "Achar que a denúncia não teria resultado",
+              "quantidade": 1,
+              "percentual": 16.7
+            },
+            {
+              "rotulo": "Preferir não reviver o ocorrido",
+              "quantidade": 1,
+              "percentual": 16.7
+            }
+          ],
+          "resumo": "Desconhecimento dos canais, falta de tempo ou energia no pós-parto e medo de retaliação ou julgamento receberam 2 marcações cada.",
+          "categoria": "Denúncia e barreiras",
+          "detalhe_base": {
+            "na": 7,
+            "sem_ocorrencia": 2,
+            "livre": 1,
+            "branco": 0,
+            "demais": 0
+          }
+        },
+        {
+          "id": "experiencias-motivos-outras",
+          "titulo": "Por que outras mulheres não denunciam",
+          "pergunta": "Na percepção das participantes, por que outras mulheres não denunciam?",
+          "tipo": "multipla",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Dificuldade de reconhecer a situação como violência",
+              "quantidade": 10,
+              "percentual": 62.5
+            },
+            {
+              "rotulo": "Medo de retaliação",
+              "quantidade": 3,
+              "percentual": 18.8
+            },
+            {
+              "rotulo": "Achar que a denúncia não teria resultado",
+              "quantidade": 2,
+              "percentual": 12.5
+            },
+            {
+              "rotulo": "Desconhecimento dos canais de denúncia",
+              "quantidade": 1,
+              "percentual": 6.2
+            }
+          ],
+          "resumo": "10 das 16 participantes apontaram dificuldade de reconhecer a situação como violência. Medo de retaliação foi citado por 3.",
+          "categoria": "Denúncia e barreiras"
+        },
+        {
+          "id": "percepcao-autorreconhecimento",
+          "titulo": "Reconhecimento da experiência",
+          "pergunta": "A participante considera que viveu violência obstétrica?",
+          "tipo": "unica",
+          "base": 16,
+          "elegiveis": 16,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Não",
+              "quantidade": 11,
+              "percentual": 68.8
+            },
+            {
+              "rotulo": "Sim ou em dúvida",
+              "quantidade": 5,
+              "percentual": 31.2
+            }
+          ],
+          "resumo": "11 das 16 responderam que não. 5 responderam que sim ou que tinham dúvida.",
+          "categoria": "Reconhecimento"
+        }
+      ]
+    },
+    {
+      "id": "profissionais",
+      "titulo": "Doulas e acompanhantes",
+      "descricao": "5 respostas do formulário de doulas e acompanhantes de parto.",
+      "graficos": [
+        {
+          "id": "doulas-locais-atuacao",
+          "titulo": "Locais de atuação",
+          "pergunta": "Em que tipos de instituição ocorre o acompanhamento de partos?",
+          "tipo": "multipla",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Hospital público (SUS)",
+              "quantidade": 5,
+              "percentual": 100
+            },
+            {
+              "rotulo": "Hospital ou maternidade privada/convênio",
+              "quantidade": 4,
+              "percentual": 80
+            },
+            {
+              "rotulo": "Casa de parto",
+              "quantidade": 3,
+              "percentual": 60
+            },
+            {
+              "rotulo": "Domicílio",
+              "quantidade": 2,
+              "percentual": 40
+            }
+          ],
+          "resumo": "Hospital público foi assinalado nas 5 respostas. Hospital privado apareceu em 4 e casa de parto em 3.",
+          "categoria": "Atuação no atendimento"
+        },
+        {
+          "id": "doulas-impedimento",
+          "titulo": "Impedimento de entrada",
+          "pergunta": "A entrada na sala de parto foi impedida mesmo com autorização?",
+          "tipo": "unica",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Sim, mais de uma vez",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Sim, uma vez",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Não",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "4 das 5 participantes relataram impedimento de entrada ao menos uma vez. 2 disseram que aconteceu mais de uma vez.",
+          "categoria": "Atuação no atendimento"
+        },
+        {
+          "id": "doulas-desrespeito-equipe",
+          "titulo": "Desrespeito ou intimidação",
+          "pergunta": "Houve desrespeito ou intimidação pela equipe de saúde?",
+          "tipo": "unica",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Sim, algumas vezes",
+              "quantidade": 3,
+              "percentual": 60
+            },
+            {
+              "rotulo": "Não",
+              "quantidade": 1,
+              "percentual": 20
+            },
+            {
+              "rotulo": "Sim, frequentemente",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "4 das 5 participantes relataram desrespeito ou intimidação. 3 disseram que aconteceu algumas vezes.",
+          "categoria": "Atuação no atendimento"
+        },
+        {
+          "id": "doulas-respaldo",
+          "titulo": "Respaldo para intervir",
+          "pergunta": "Há respaldo legal ou institucional para intervir?",
+          "tipo": "unica",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Parcialmente, em algumas situações",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Respaldo insuficiente",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Sentia que tinha respaldo",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "2 das 5 participantes disseram não ter respaldo suficiente, 2 disseram ter respaldo parcial e 1 se sentia respaldada.",
+          "categoria": "Atuação no atendimento"
+        },
+        {
+          "id": "doulas-frequencia-situacoes",
+          "titulo": "Frequência de situações presenciadas",
+          "pergunta": "Com que frequência foram presenciadas situações consideradas violência obstétrica?",
+          "tipo": "unica",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Algumas vezes",
+              "quantidade": 3,
+              "percentual": 60
+            },
+            {
+              "rotulo": "Frequentemente",
+              "quantidade": 2,
+              "percentual": 40
+            }
+          ],
+          "resumo": "As 5 participantes disseram já ter presenciado essas situações. 3 responderam algumas vezes e 2 frequentemente.",
+          "categoria": "Atuação no atendimento"
+        },
+        {
+          "id": "doulas-tipos-situacoes",
+          "titulo": "Situações presenciadas",
+          "pergunta": "Quais situações foram presenciadas durante a atuação?",
+          "tipo": "multipla",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Negligência ou demora no atendimento",
+              "quantidade": 4,
+              "percentual": 80
+            },
+            {
+              "rotulo": "Procedimento realizado sem consentimento da parturiente",
+              "quantidade": 4,
+              "percentual": 80
+            },
+            {
+              "rotulo": "Comentários constrangedores ou de julgamento por parte da equipe",
+              "quantidade": 3,
+              "percentual": 60
+            },
+            {
+              "rotulo": "Imobilização ou restrição de movimentos sem necessidade clínica",
+              "quantidade": 3,
+              "percentual": 60
+            },
+            {
+              "rotulo": "Negativa ou restrição indevida do direito a acompanhante",
+              "quantidade": 3,
+              "percentual": 60
+            },
+            {
+              "rotulo": "Uso de medicação ou ocitocina sem explicação adequada à parturiente",
+              "quantidade": 3,
+              "percentual": 60
+            },
+            {
+              "rotulo": "Separação entre mãe e bebê sem justificativa médica clara",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Episiotomia, manobra de Kristeller, manobra de Valsalva",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "Negligência ou demora e procedimentos sem consentimento foram assinalados em 4 das 5 respostas.",
+          "categoria": "Atuação no atendimento"
+        },
+        {
+          "id": "doulas-acoes-apoio",
+          "titulo": "Ações de apoio",
+          "pergunta": "Quais ações são adotadas nessas situações?",
+          "tipo": "multipla",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Apoiar emocionalmente, sem confronto direto com a equipe",
+              "quantidade": 5,
+              "percentual": 100
+            },
+            {
+              "rotulo": "Orientar a parturiente sobre seus direitos no momento",
+              "quantidade": 5,
+              "percentual": 100
+            },
+            {
+              "rotulo": "Intervir diretamente junto à equipe",
+              "quantidade": 1,
+              "percentual": 20
+            },
+            {
+              "rotulo": "Orientar o acompanhante familiar",
+              "quantidade": 1,
+              "percentual": 20
+            },
+            {
+              "rotulo": "Registrar o ocorrido para orientar denúncia posterior",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "As 5 participantes assinalaram apoio emocional e orientação sobre direitos.",
+          "categoria": "Apoio e reconhecimento"
+        },
+        {
+          "id": "doulas-orientacao-denuncia",
+          "titulo": "Apoio para denúncia",
+          "pergunta": "Houve orientação ou apoio para uma denúncia formal?",
+          "tipo": "unica",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Sim, uma vez",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Não",
+              "quantidade": 1,
+              "percentual": 20
+            },
+            {
+              "rotulo": "Orientou sobre os canais, mas não acompanhou denúncia",
+              "quantidade": 1,
+              "percentual": 20
+            },
+            {
+              "rotulo": "Sim, mais de uma vez",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "2 das 5 participantes disseram ter apoiado uma denúncia uma vez. As outras respostas variaram entre apoio recorrente, orientação sobre canais e ausência de apoio.",
+          "categoria": "Apoio e reconhecimento"
+        },
+        {
+          "id": "doulas-percepcao-identificacao",
+          "titulo": "Identificação pelas parturientes",
+          "pergunta": "As parturientes costumam identificar e denunciar violência obstétrica?",
+          "tipo": "unica",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "A maioria não sabe identificar nem denunciar",
+              "quantidade": 4,
+              "percentual": 80
+            },
+            {
+              "rotulo": "Sabem identificar, mas raramente denunciam",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "4 das 5 participantes disseram que a maioria das parturientes não sabe identificar nem denunciar.",
+          "categoria": "Apoio e reconhecimento"
+        },
+        {
+          "id": "doulas-percepcao-reconhecimento-equipe",
+          "titulo": "Reconhecimento pela equipe",
+          "pergunta": "Profissionais de saúde reconhecem as próprias práticas como violência obstétrica?",
+          "tipo": "unica",
+          "base": 5,
+          "elegiveis": 5,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "Resumo das respostas baseado nos dados do formulário.",
+          "itens": [
+            {
+              "rotulo": "Apenas uma minoria reconhece",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Não, a maioria não reconhece",
+              "quantidade": 2,
+              "percentual": 40
+            },
+            {
+              "rotulo": "Sim, a maioria reconhece",
+              "quantidade": 1,
+              "percentual": 20
+            }
+          ],
+          "resumo": "2 das 5 participantes disseram que a maioria não reconhece. 2 disseram que apenas uma minoria reconhece.",
+          "categoria": "Apoio e reconhecimento"
+        }
+      ]
+    },
+    {
+      "id": "comuns",
+      "titulo": "Perguntas em comum",
+      "descricao": "Comparação das perguntas presentes nos dois formulários, com as bases separadas.",
+      "graficos": [
+        {
+          "id": "comparacao-subnotificacao",
+          "titulo": "Percepção de subnotificação",
+          "pergunta": "Quanto a violência obstétrica é considerada subnotificada?",
+          "tipo": "comparativa",
+          "base": 21,
+          "elegiveis": 21,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "As quantidades e os percentuais usam a base de cada formulário.",
+          "itens": [
+            {
+              "rotulo": "Experiências de parto, notas 4 ou 5",
+              "quantidade": 11,
+              "base": 16,
+              "percentual": 68.8
+            },
+            {
+              "rotulo": "Doulas e acompanhantes, notas 4 ou 5",
+              "quantidade": 5,
+              "base": 5,
+              "percentual": 100
+            }
+          ],
+          "resumo": "11 das 16 mulheres e as 5 doulas consideraram a violência obstétrica muito ou extremamente subnotificada no Brasil (notas 4 ou 5)."
+        },
+        {
+          "id": "comparacao-direitos",
+          "titulo": "Conhecimento prévio dos direitos",
+          "pergunta": "Havia conhecimento sobre os direitos durante o parto?",
+          "tipo": "comparativa",
+          "base": 20,
+          "elegiveis": 21,
+          "sem_resposta": 0,
+          "excluidas": 1,
+          "nota": "As quantidades e os percentuais usam a base de cada formulário.",
+          "itens": [
+            {
+              "rotulo": "Experiências de parto, sim ou parcialmente",
+              "quantidade": 11,
+              "base": 15,
+              "percentual": 73.3
+            },
+            {
+              "rotulo": "Doulas e acompanhantes, sim ou parcialmente",
+              "quantidade": 5,
+              "base": 5,
+              "percentual": 100
+            }
+          ],
+          "resumo": "11 das 15 mulheres com resposta válida e as 5 doulas disseram conhecer os direitos total ou parcialmente."
+        },
+        {
+          "id": "comparacao-busca-vo",
+          "titulo": "Busca de informações sobre o tema",
+          "pergunta": "Já houve busca de informações sobre violência obstétrica?",
+          "tipo": "comparativa",
+          "base": 21,
+          "elegiveis": 21,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "As quantidades e os percentuais usam a base de cada formulário.",
+          "itens": [
+            {
+              "rotulo": "Sim, experiências de parto",
+              "quantidade": 11,
+              "base": 16,
+              "percentual": 68.8
+            },
+            {
+              "rotulo": "Sim, doulas e acompanhantes",
+              "quantidade": 5,
+              "base": 5,
+              "percentual": 100
+            }
+          ],
+          "resumo": "11 das 16 mulheres e as 5 doulas disseram já ter buscado informações sobre o tema."
+        },
+        {
+          "id": "comparacao-conversas",
+          "titulo": "Conversas sobre o tema",
+          "pergunta": "Houve conversa sobre violência obstétrica com pessoas próximas?",
+          "tipo": "comparativa",
+          "base": 21,
+          "elegiveis": 21,
+          "sem_resposta": 0,
+          "excluidas": 0,
+          "nota": "As quantidades e os percentuais usam a base de cada formulário.",
+          "itens": [
+            {
+              "rotulo": "Sim, experiências de parto",
+              "quantidade": 12,
+              "base": 16,
+              "percentual": 75
+            },
+            {
+              "rotulo": "Sim, doulas e acompanhantes",
+              "quantidade": 5,
+              "base": 5,
+              "percentual": 100
+            }
+          ],
+          "resumo": "12 das 16 mulheres e as 5 doulas disseram já ter conversado sobre o tema."
+        }
+      ]
+    }
+  ]
 }

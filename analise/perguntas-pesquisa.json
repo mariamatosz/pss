@@ -1,0 +1,720 @@
+{
+  "sintese": "Os formulários reúnem relatos de experiências de parto e de atuação de doulas e acompanhantes.",
+  "mulheres": [
+    {
+      "id": "experiencias-informacao-pre-natal",
+      "titulo": "Direitos no pré-natal",
+      "pergunta": "Durante o pré-natal, houve informação sobre direitos no parto?",
+      "categoria": "Acolhimento e direitos",
+      "coluna": "recebeu informações sobre seus direitos",
+      "tipo": "unica",
+      "opcoes": {
+        "clara": "Sim, de forma clara e detalhada",
+        "superficial": "Sim, mas de forma superficial",
+        "nenhuma": "Não recebi nenhuma informação sobre meus direitos"
+      },
+      "rotulos": {
+        "clara": "Informação clara e detalhada",
+        "superficial": "Informação superficial",
+        "nenhuma": "Nenhuma informação sobre direitos"
+      }
+    },
+    {
+      "id": "experiencias-tipo-parto",
+      "titulo": "Tipo de parto",
+      "pergunta": "Qual foi o tipo de parto mais recente?",
+      "categoria": "Contexto do parto",
+      "coluna": "qual foi o tipo de parto mais recente",
+      "tipo": "unica",
+      "opcoes": {
+        "vaginal": "Parto normal (vaginal) sem intervenções",
+        "indicacao": "Cesárea por indicação médica/obstetra",
+        "decisao": "Cesárea por decisão própria",
+        "intervencao": "Parto normal com intervenções (episiotomia, fórceps, manobra de Kristeller, etc.)"
+      },
+      "rotulos": {
+        "vaginal": "Parto vaginal sem intervenções",
+        "indicacao": "Cesárea por indicação médica",
+        "decisao": "Cesárea por decisão da participante",
+        "intervencao": "Parto vaginal com intervenções"
+      }
+    },
+    {
+      "id": "experiencias-instituicao",
+      "titulo": "Local do parto",
+      "pergunta": "Em que tipo de instituição ocorreu o parto?",
+      "categoria": "Contexto do parto",
+      "coluna": "em que tipo de instituição ocorreu o parto",
+      "tipo": "unica",
+      "opcoes": {
+        "privado": "Hospital ou maternidade privada/convênio",
+        "publico": "Hospital público (SUS)",
+        "domicilio": "Domicílio (parto domiciliar planejado)",
+        "casa": "Casa de parto"
+      }
+    },
+    {
+      "id": "experiencias-acompanhante",
+      "titulo": "Acompanhamento no parto",
+      "pergunta": "Houve acompanhante durante o trabalho de parto ou parto?",
+      "categoria": "Acompanhamento",
+      "coluna": "você teve acompanhante durante",
+      "tipo": "unica",
+      "opcoes": {
+        "todo": "Sim, por todo o período",
+        "parte": "Sim, mas apenas em parte do tempo",
+        "sem": "Não, mas não era minha preferência"
+      },
+      "rotulos": {
+        "todo": "Acompanhante durante todo o período",
+        "parte": "Acompanhante em parte do tempo",
+        "sem": "Ausência de acompanhante"
+      },
+      "nome_agrupado": "Presença parcial ou ausência de acompanhante"
+    },
+    {
+      "id": "experiencias-doula",
+      "titulo": "Apoio de doula",
+      "pergunta": "Houve apoio de doula durante o parto?",
+      "categoria": "Acompanhamento",
+      "coluna": "contou com o apoio de uma doula",
+      "tipo": "unica",
+      "opcoes": {
+        "desconhecia": "Não sabia o que era doula na época",
+        "preferencia": "Não, e não era minha preferência",
+        "queria": "Não, mas eu queria ter tido",
+        "sim": "Sim"
+      },
+      "rotulos": {
+        "desconhecia": "Desconhecia o trabalho da doula na época",
+        "preferencia": "Preferiu não ter doula",
+        "queria": "Gostaria de ter contado com uma doula",
+        "sim": "Teve apoio de doula"
+      }
+    },
+    {
+      "id": "experiencias-episiotomia",
+      "titulo": "Episiotomia",
+      "pergunta": "Houve episiotomia e a parturiente foi informada e consentiu?",
+      "categoria": "Procedimentos e consentimento",
+      "coluna": "submetida a episiotomia",
+      "tipo": "unica",
+      "opcoes": {
+        "nao": "Não",
+        "consentiu": "Sim, e fui informada e consenti",
+        "nao_lembra": "Não sei / não me lembro",
+        "nao_consultada": "Sim, mas não fui informada nem consultada"
+      },
+      "rotulos": {
+        "nao": "Sem episiotomia",
+        "consentiu": "Episiotomia com informação e consentimento",
+        "nao_lembra": "Não soube dizer ou não se lembrava",
+        "nao_consultada": "Episiotomia sem informação ou consulta prévia"
+      },
+      "nome_agrupado": "Outras experiências com a episiotomia"
+    },
+    {
+      "id": "experiencias-consentimento",
+      "titulo": "Consentimento informado",
+      "pergunta": "Foi assinado algum documento de consentimento antes dos procedimentos?",
+      "categoria": "Procedimentos e consentimento",
+      "coluna": "assinou algum documento de consentimento informado",
+      "tipo": "unica",
+      "opcoes": {
+        "nao_lembra": "Não me lembro",
+        "nao_assinou": "Não assinei nenhum documento",
+        "leu": "Sim, assinei e tive tempo de ler e entender",
+        "sem_tempo": "Sim, mas assinei sem ter tempo ou condição de ler com atenção"
+      },
+      "rotulos": {
+        "nao_lembra": "Não se lembrava de ter assinado",
+        "nao_assinou": "Não assinou documento",
+        "leu": "Assinou e teve tempo para ler e entender",
+        "sem_tempo": "Assinou sem tempo ou condições para ler com atenção"
+      }
+    },
+    {
+      "id": "experiencias-peregrinacao",
+      "titulo": "Busca por atendimento",
+      "pergunta": "Foi necessário procurar mais de um serviço até conseguir atendimento?",
+      "categoria": "Acesso ao atendimento",
+      "coluna": "você passou por peregrinação obstétrica",
+      "tipo": "unica",
+      "opcoes": {
+        "primeiro": "Não, fui atendida no primeiro local",
+        "na": "Não se aplica",
+        "varios": "Sim, fui a dois ou mais lugares antes de ser atendida"
+      },
+      "rotulos": {
+        "primeiro": "Atendimento no primeiro local",
+        "na": "Não se aplica",
+        "varios": "Busca por dois ou mais serviços"
+      }
+    },
+    {
+      "id": "experiencias-situacoes",
+      "titulo": "Situações vividas",
+      "pergunta": "Quais situações foram vividas durante o trabalho de parto ou parto?",
+      "categoria": "Situações vividas",
+      "coluna": "vivenciou alguma das situações abaixo",
+      "tipo": "multipla",
+      "opcoes": {
+        "nenhuma": "Não vivenciei nenhuma das situações acima",
+        "informacao": "Falta de informação clara sobre procedimentos realizados",
+        "comentarios": "Comentários constrangedores, grosseiros ou de julgamento por parte da equipe",
+        "atendimento": "Negativa ou demora no atendimento ao chegar à unidade",
+        "sem_autorizacao": "Procedimento realizado sem pedir sua autorização (ex.: episiotomia, toque vaginal repetido, manobra de Kristeller)",
+        "dor": "Sentir que sua dor ou desconforto foi ignorado pela equipe",
+        "pressao": "Comentários ou pressões relacionados ao seu peso, aparência ou comportamento",
+        "acompanhante": "Negativa de acompanhante durante o trabalho de parto/parto"
+      },
+      "rotulos": {
+        "nenhuma": "Nenhuma das situações listadas",
+        "informacao": "Falta de explicação sobre procedimentos",
+        "comentarios": "Comentários constrangedores ou de julgamento",
+        "atendimento": "Recusa ou demora no atendimento",
+        "sem_autorizacao": "Procedimento sem autorização",
+        "dor": "Dor ou desconforto ignorado pela equipe",
+        "pressao": "Pressão sobre peso, aparência ou comportamento",
+        "acompanhante": "Recusa de acompanhante"
+      },
+      "nome_agrupado": "Outras situações durante o atendimento"
+    },
+    {
+      "id": "experiencias-tipos-violencia",
+      "titulo": "Tipos identificados",
+      "pergunta": "Quais tipos de violência foram identificados?",
+      "categoria": "Reconhecimento",
+      "coluna": "consegue identificar qual tipo de violência",
+      "tipo": "multipla",
+      "opcoes": {
+        "nenhuma": "Não vivenciei violência obstétrica",
+        "indefinido": "Nao consigo identificar o tipo",
+        "informacional": "Violência informacional (não explicar procedimentos, não dar diagnóstico, negar informação)",
+        "psicologica": "Violência psicológica (humilhação, ameaças, xingamentos, silenciamento)",
+        "fisica": "Violência física (procedimentos sem consentimento, imobilização, manobras forçadas)"
+      },
+      "rotulos": {
+        "nenhuma": "Não relatou violência obstétrica",
+        "indefinido": "Teve dificuldade para identificar o tipo",
+        "informacional": "Violência informacional",
+        "psicologica": "Violência psicológica",
+        "fisica": "Violência física"
+      },
+      "nome_agrupado": "Outros tipos de violência citados"
+    },
+    {
+      "id": "experiencias-tempo-reconhecimento",
+      "titulo": "Quando houve reconhecimento",
+      "pergunta": "Quando a experiência passou a ser reconhecida como violência obstétrica?",
+      "categoria": "Reconhecimento",
+      "coluna": "quanto tempo após o parto você reconheceu",
+      "tipo": "unica",
+      "opcoes": {
+        "na": "Não se aplica",
+        "duvida": "Ainda não tenho certeza",
+        "no_parto": "Reconheci no momento, durante o parto",
+        "meses": "Semanas ou meses depois",
+        "anos": "Anos depois"
+      },
+      "rotulos": {
+        "na": "Não se aplica",
+        "duvida": "Ainda havia dúvida",
+        "no_parto": "Durante o parto",
+        "meses": "Semanas ou meses depois",
+        "anos": "Anos depois"
+      },
+      "nome_agrupado": "Momento do reconhecimento ou dúvida"
+    },
+    {
+      "id": "experiencias-fonte-informacao",
+      "titulo": "Primeiro contato com o tema",
+      "pergunta": "Qual foi a primeira fonte de informação sobre violência obstétrica?",
+      "categoria": "Reconhecimento",
+      "coluna": "quem ou o que te informou",
+      "tipo": "unica",
+      "opcoes": {
+        "redes": "Redes sociais ou influenciadores",
+        "noticias": "Notícias ou reportagens",
+        "doula": "Doula ou acompanhante de parto",
+        "proximos": "Amigos, familiares ou outras mães",
+        "equipe": "Profissional de saúde (médico(a), enfermeiro(a), etc.)",
+        "questionario": "Nunca ouvi falar antes deste questionário",
+        "busca": "Pesquisa própria na internet"
+      },
+      "rotulos": {
+        "redes": "Redes sociais ou influenciadores",
+        "noticias": "Notícias ou reportagens",
+        "doula": "Doula ou acompanhante",
+        "proximos": "Amigos, familiares ou outras mães",
+        "equipe": "Profissional de saúde",
+        "questionario": "Primeiro contato no questionário",
+        "busca": "Busca na internet"
+      },
+      "nome_agrupado": "Outros primeiros contatos com o tema"
+    },
+    {
+      "id": "experiencias-conversa-equipe",
+      "titulo": "Conversa com a equipe",
+      "pergunta": "Houve conversa com profissionais sobre o que aconteceu no parto?",
+      "categoria": "Apoio após o parto",
+      "coluna": "algum profissional da equipe conversou",
+      "tipo": "unica",
+      "opcoes": {
+        "clara": "Sim, de forma clara e acolhedora",
+        "superficial": "Sim, mas de forma superficial",
+        "nenhuma": "Não houve nenhuma conversa"
+      },
+      "rotulos": {
+        "clara": "Conversa clara e acolhedora",
+        "superficial": "Conversa superficial",
+        "nenhuma": "Nenhuma conversa"
+      }
+    },
+    {
+      "id": "experiencias-impacto-pos-parto",
+      "titulo": "Impactos após o parto",
+      "pergunta": "A experiência afetou a saúde física ou emocional após o parto?",
+      "categoria": "Apoio após o parto",
+      "coluna": "afetou sua saúde física ou emocional",
+      "tipo": "unica",
+      "opcoes": {
+        "na": "Não se aplica",
+        "sem_impacto": "Não percebi impacto",
+        "significativo": "Sim, de forma significativa",
+        "leve": "Sim, mas de forma leve",
+        "incerto": "Ainda não sei avaliar"
+      },
+      "rotulos": {
+        "na": "Não se aplica",
+        "sem_impacto": "Nenhum impacto percebido",
+        "significativo": "Impacto significativo",
+        "leve": "Impacto leve",
+        "incerto": "Ainda não sabia avaliar"
+      },
+      "nome_agrupado": "Impacto percebido ou ainda incerto"
+    },
+    {
+      "id": "experiencias-saude-mental",
+      "titulo": "Apoio em saúde mental",
+      "pergunta": "Foi buscado ou recebido apoio de saúde mental após o parto?",
+      "categoria": "Apoio após o parto",
+      "coluna": "suporte de saúde mental no pós-parto",
+      "tipo": "unica",
+      "opcoes": {
+        "sem_necessidade": "Não busquei e não senti necessidade",
+        "precisava": "Não busquei, mas sentia que precisava",
+        "sem_atendimento": "Sim, busquei mas não consegui atendimento"
+      },
+      "rotulos": {
+        "sem_necessidade": "Não sentiu necessidade de buscar apoio",
+        "precisava": "Sentiu necessidade, mas não buscou apoio",
+        "sem_atendimento": "Buscou apoio e não conseguiu atendimento"
+      }
+    },
+    {
+      "id": "experiencias-maternidade-futura",
+      "titulo": "Planos de maternidade",
+      "pergunta": "A experiência influenciou decisões futuras sobre maternidade?",
+      "categoria": "Apoio após o parto",
+      "coluna": "influenciou alguma decisão sua sobre maternidade",
+      "tipo": "unica",
+      "opcoes": {
+        "nao": "Não influenciou",
+        "indecisa": "Ainda não pensei nisso",
+        "contexto": "Sim, pretendo ter mais filhos mas em contexto diferente (outro hospital, parto domiciliar, etc.)",
+        "evitar": "Sim, prefiro evitar uma nova gestação",
+        "apoio": "Sim, pretendo contar com doula ou acompanhante especializado da próxima vez"
+      },
+      "rotulos": {
+        "nao": "Sem influência nos planos",
+        "indecisa": "Ainda não havia pensado no assunto",
+        "contexto": "Planejava outro parto em condições diferentes",
+        "evitar": "Preferia evitar nova gestação",
+        "apoio": "Pretendia ter apoio especializado no próximo parto"
+      },
+      "nome_agrupado": "Mudanças nos planos de maternidade"
+    },
+    {
+      "id": "experiencias-denuncia",
+      "titulo": "Denúncia formal",
+      "pergunta": "O ocorrido foi relatado ou denunciado formalmente?",
+      "categoria": "Denúncia e barreiras",
+      "coluna": "chegou a relatar ou denunciar formalmente",
+      "tipo": "unica",
+      "opcoes": {
+        "sabe": "Não, mas eu saberia onde denunciar",
+        "nao_sabe": "Não, e não saberia onde denunciar",
+        "sim": "Sim",
+        "nao": "Não",
+        "na": "Não se aplica"
+      },
+      "excluir": [
+        "na"
+      ],
+      "prefixos": {
+        "sim": "sim"
+      },
+      "juntar": {
+        "Denunciou formalmente": [
+          "sim"
+        ],
+        "Não denunciou formalmente": [
+          "sabe",
+          "nao_sabe",
+          "nao"
+        ]
+      }
+    },
+    {
+      "id": "experiencias-motivos-nao-denuncia",
+      "titulo": "Motivos para não denunciar",
+      "pergunta": "Quais motivos foram apontados para não realizar uma denúncia formal?",
+      "categoria": "Denúncia e barreiras",
+      "coluna": "se você não denunciou",
+      "tipo": "multipla",
+      "opcoes": {
+        "canais": "Desconhecimento dos canais de denúncia",
+        "tempo": "Falta de tempo ou energia no pos-parto",
+        "medo": "Medo de retaliação ou de novo julgamento",
+        "sem_resultado": "Sentimento de que não vai resultar em nada",
+        "reviver": "Não queria reviver o ocorrido",
+        "na": "Não se aplica",
+        "nao_viveu": "Não vivi violência obstétrica",
+        "sem_ocorrencia": "Não houve algo a denunciar"
+      },
+      "excluir": [
+        "na",
+        "nao_viveu",
+        "sem_ocorrencia"
+      ],
+      "rotulos": {
+        "canais": "Desconhecimento dos canais de denúncia",
+        "tempo": "Falta de tempo ou energia no pós-parto",
+        "medo": "Medo de retaliação ou julgamento",
+        "sem_resultado": "Achar que a denúncia não teria resultado",
+        "reviver": "Preferir não reviver o ocorrido",
+        "na": "Não se aplica",
+        "nao_viveu": "Não vivenciou violência obstétrica",
+        "sem_ocorrencia": "Não havia o que denunciar"
+      },
+      "somente_motivos": true,
+      "minimo_publico": 1
+    },
+    {
+      "id": "experiencias-motivos-outras",
+      "titulo": "Por que outras mulheres não denunciam",
+      "pergunta": "Na percepção das participantes, por que outras mulheres não denunciam?",
+      "categoria": "Denúncia e barreiras",
+      "coluna": "principal motivo pelo qual outras mulheres não denunciam",
+      "tipo": "multipla",
+      "opcoes": {
+        "reconhecer": "Dificuldade de reconhecer a situação como violência",
+        "medo": "Medo de retaliacao",
+        "sem_resultado": "Sentimento de que não vai resultar em nada",
+        "canais": "Desconhecimento dos canais de denúncia"
+      },
+      "rotulos": {
+        "reconhecer": "Dificuldade de reconhecer a situação como violência",
+        "medo": "Medo de retaliação",
+        "sem_resultado": "Achar que a denúncia não teria resultado",
+        "canais": "Desconhecimento dos canais de denúncia"
+      },
+      "nome_agrupado": "Outros motivos apontados"
+    },
+    {
+      "id": "percepcao-autorreconhecimento",
+      "titulo": "Reconhecimento da experiência",
+      "pergunta": "A participante considera que viveu violência obstétrica?",
+      "categoria": "Reconhecimento",
+      "coluna": "considera que viveu algum tipo de violência obstétrica",
+      "tipo": "unica",
+      "opcoes": {
+        "nao": "Não",
+        "sim": "Sim, claramente",
+        "duvida": "Acho que sim, mas não tenho certeza"
+      },
+      "juntar": {
+        "Sim ou em dúvida": [
+          "sim",
+          "duvida"
+        ]
+      }
+    }
+  ],
+  "profissionais": [
+    {
+      "id": "doulas-locais-atuacao",
+      "titulo": "Locais de atuação",
+      "pergunta": "Em que tipos de instituição ocorre o acompanhamento de partos?",
+      "categoria": "Atuação no atendimento",
+      "coluna": "instituição você costuma acompanhar partos",
+      "tipo": "multipla",
+      "opcoes": {
+        "publico": "Hospital público (SUS)",
+        "privado": "Hospital ou maternidade privada/convênio",
+        "casa": "Casa de parto",
+        "domicilio": "Domicilio"
+      },
+      "rotulos": {
+        "domicilio": "Domicílio"
+      }
+    },
+    {
+      "id": "doulas-impedimento",
+      "titulo": "Impedimento de entrada",
+      "pergunta": "A entrada na sala de parto foi impedida mesmo com autorização?",
+      "categoria": "Atuação no atendimento",
+      "coluna": "impedida de entrar na sala de parto",
+      "tipo": "unica",
+      "opcoes": {
+        "repetido": "Sim, mais de uma vez",
+        "uma": "Sim, uma vez",
+        "nao": "Não"
+      }
+    },
+    {
+      "id": "doulas-desrespeito-equipe",
+      "titulo": "Desrespeito ou intimidação",
+      "pergunta": "Houve desrespeito ou intimidação pela equipe de saúde?",
+      "categoria": "Atuação no atendimento",
+      "coluna": "desrespeitada ou intimidada",
+      "tipo": "unica",
+      "opcoes": {
+        "algumas": "Sim, algumas vezes",
+        "frequente": "Sim, frequentemente",
+        "nao": "Não"
+      }
+    },
+    {
+      "id": "doulas-respaldo",
+      "titulo": "Respaldo para intervir",
+      "pergunta": "Há respaldo legal ou institucional para intervir?",
+      "categoria": "Atuação no atendimento",
+      "coluna": "respaldo legal ou institucional",
+      "tipo": "unica",
+      "opcoes": {
+        "insuficiente": "Não, sinto que nao tenho respaldo suficiente",
+        "parcial": "Parcialmente, em algumas situações",
+        "sim": "Sim, me sinto respaldada"
+      },
+      "rotulos": {
+        "insuficiente": "Respaldo insuficiente",
+        "sim": "Sentia que tinha respaldo"
+      }
+    },
+    {
+      "id": "doulas-frequencia-situacoes",
+      "titulo": "Frequência de situações presenciadas",
+      "pergunta": "Com que frequência foram presenciadas situações consideradas violência obstétrica?",
+      "categoria": "Atuação no atendimento",
+      "coluna": "com que frequência você presenciou situações",
+      "tipo": "unica",
+      "opcoes": {
+        "algumas": "Algumas vezes",
+        "frequente": "Frequentemente",
+        "nunca": "Nunca",
+        "raro": "Raramente",
+        "sempre": "Sempre"
+      }
+    },
+    {
+      "id": "doulas-tipos-situacoes",
+      "titulo": "Situações presenciadas",
+      "pergunta": "Quais situações foram presenciadas durante a atuação?",
+      "categoria": "Atuação no atendimento",
+      "coluna": "quais tipos de situação você já presenciou",
+      "tipo": "multipla",
+      "opcoes": {
+        "demora": "Negligência ou demora no atendimento",
+        "consentimento": "Procedimento realizado sem consentimento da parturiente",
+        "comentarios": "Comentários constrangedores ou de julgamento por parte da equipe",
+        "imobilizacao": "Imobilização ou restrição de movimentos sem necessidade clínica",
+        "acompanhante": "Negativa ou restrição indevida do direito a acompanhante",
+        "medicacao": "Uso de medicação ou ocitocina sem explicação adequada à parturiente",
+        "separacao": "Separação mãe-bebe sem justificativa medica clara",
+        "intervencoes": "Episiotomia, manobra de Kristeller, manobra de Valsalva"
+      },
+      "rotulos": {
+        "separacao": "Separação entre mãe e bebê sem justificativa médica clara"
+      }
+    },
+    {
+      "id": "doulas-acoes-apoio",
+      "titulo": "Ações de apoio",
+      "pergunta": "Quais ações são adotadas nessas situações?",
+      "categoria": "Apoio e reconhecimento",
+      "coluna": "qual ação você costuma tomar",
+      "tipo": "multipla",
+      "opcoes": {
+        "emocional": "Apoiar emocionalmente, sem confronto direto com a equipe",
+        "direitos": "Orientar a parturiente sobre seus direitos no momento",
+        "intervir": "Intervir diretamente junto a equipe",
+        "familia": "Orientar o acompanhante familiar",
+        "registrar": "Registrar o ocorrido para orientar denúncia posterior"
+      },
+      "rotulos": {
+        "intervir": "Intervir diretamente junto à equipe"
+      }
+    },
+    {
+      "id": "doulas-orientacao-denuncia",
+      "titulo": "Apoio para denúncia",
+      "pergunta": "Houve orientação ou apoio para uma denúncia formal?",
+      "categoria": "Apoio e reconhecimento",
+      "coluna": "apoiou uma parturiente a fazer uma denuncia formal",
+      "tipo": "unica",
+      "opcoes": {
+        "uma": "Sim, uma vez",
+        "repetido": "Sim, mais de uma vez",
+        "nao": "Não",
+        "canais": "Não, mas já orientei sobre os canais existentes"
+      },
+      "rotulos": {
+        "canais": "Orientou sobre os canais, mas não acompanhou denúncia"
+      }
+    },
+    {
+      "id": "doulas-percepcao-identificacao",
+      "titulo": "Identificação pelas parturientes",
+      "pergunta": "As parturientes costumam identificar e denunciar violência obstétrica?",
+      "categoria": "Apoio e reconhecimento",
+      "coluna": "parturientes que você acompanha costumam saber identificar",
+      "tipo": "unica",
+      "opcoes": {
+        "sem": "A maioria não sabe identificar nem denunciar",
+        "raro": "Sabem identificar, mas raramente denunciam"
+      },
+      "permite_multiplas": true
+    },
+    {
+      "id": "doulas-percepcao-reconhecimento-equipe",
+      "titulo": "Reconhecimento pela equipe",
+      "pergunta": "Profissionais de saúde reconhecem as próprias práticas como violência obstétrica?",
+      "categoria": "Apoio e reconhecimento",
+      "coluna": "profissionais de saúde reconhecem suas próprias práticas",
+      "tipo": "unica",
+      "opcoes": {
+        "minoria": "Alguns reconhecem, mas é minoria",
+        "nao": "Não, a maioria não reconhece",
+        "sim": "Sim, a maioria reconhece"
+      },
+      "rotulos": {
+        "minoria": "Apenas uma minoria reconhece"
+      }
+    }
+  ],
+  "comuns": [
+    {
+      "id": "comparacao-subnotificacao",
+      "titulo": "Percepção de subnotificação",
+      "pergunta": "Quanto a violência obstétrica é considerada subnotificada?",
+      "coluna": "em uma escala de 1 a 5",
+      "tipo": "comparativa",
+      "opcoes": {
+        "nota1": "1",
+        "nota2": "2",
+        "nota3": "3",
+        "nota4": "4",
+        "nota5": "5"
+      },
+      "somente_conhecidas": true,
+      "multipla": false,
+      "indicadores": [
+        {
+          "chave": "alta",
+          "opcoes": [
+            "nota4",
+            "nota5"
+          ],
+          "mulheres": "Experiências de parto, notas 4 ou 5",
+          "profissionais": "Doulas e acompanhantes, notas 4 ou 5",
+          "frase": "deram notas 4 ou 5."
+        }
+      ]
+    },
+    {
+      "id": "comparacao-direitos",
+      "titulo": "Conhecimento prévio dos direitos",
+      "pergunta": "Havia conhecimento sobre os direitos durante o parto?",
+      "coluna": "conhecia seus direitos durante o parto",
+      "tipo": "comparativa",
+      "opcoes": {
+        "bem": "Sim, conhecia bem",
+        "parcial": "Conhecia parcialmente",
+        "nao": "Não conhecia",
+        "na": "Não se aplica"
+      },
+      "excluir": [
+        "na"
+      ],
+      "multipla": false,
+      "indicadores": [
+        {
+          "chave": "conhecia",
+          "opcoes": [
+            "bem",
+            "parcial"
+          ],
+          "mulheres": "Experiências de parto, sim ou parcialmente",
+          "profissionais": "Doulas e acompanhantes, sim ou parcialmente",
+          "frase": "disseram conhecer os direitos total ou parcialmente."
+        }
+      ]
+    },
+    {
+      "id": "comparacao-busca-vo",
+      "titulo": "Busca de informações sobre o tema",
+      "pergunta": "Já houve busca de informações sobre violência obstétrica?",
+      "coluna": "já buscou informações sobre violência obstétrica na internet",
+      "tipo": "comparativa",
+      "opcoes": {
+        "sim": "Sim",
+        "nao": "Não"
+      },
+      "prefixos": {
+        "sim": "sim",
+        "nao": "nao"
+      },
+      "multipla": false,
+      "indicadores": [
+        {
+          "chave": "sim",
+          "opcoes": [
+            "sim"
+          ],
+          "mulheres": "Sim, experiências de parto",
+          "profissionais": "Sim, doulas e acompanhantes",
+          "frase": "disseram já ter buscado informações sobre o tema."
+        }
+      ]
+    },
+    {
+      "id": "comparacao-conversas",
+      "titulo": "Conversas sobre o tema",
+      "pergunta": "Houve conversa sobre violência obstétrica com pessoas próximas?",
+      "coluna": "conversou abertamente sobre violência obstétrica",
+      "tipo": "comparativa",
+      "opcoes": {
+        "sim": "Sim",
+        "nao": "Não"
+      },
+      "prefixos": {
+        "sim": "sim",
+        "nao": "nao"
+      },
+      "multipla": false,
+      "indicadores": [
+        {
+          "chave": "sim",
+          "opcoes": [
+            "sim"
+          ],
+          "mulheres": "Sim, experiências de parto",
+          "profissionais": "Sim, doulas e acompanhantes",
+          "frase": "disseram já ter conversado sobre o tema."
+        }
+      ]
+    }
+  ]
+}
